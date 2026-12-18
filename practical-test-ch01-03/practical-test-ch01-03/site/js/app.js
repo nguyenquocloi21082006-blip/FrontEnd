@@ -23,7 +23,7 @@ const createEventCard = (event) => {
 
   const img = document.createElement('img');
   img.setAttribute('src', 'img/event.svg');
-  img.setAttribute('alt', `Hình minh hoạ $4{event.name}`);
+  img.setAttribute('alt', `Hình minh hoạ ${event.name}`);
 
   const heading = document.createElement('h2');
   const link = document.createElement('a');

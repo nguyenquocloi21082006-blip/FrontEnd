@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.next/
+out/
+build/
+
+# Testing & coverage
+coverage/
+playwright-report/
+test-results/
+
+# Local environment files
+.env.local
+.env.*.local
+
+# OS & IDE metadata
+__MACOSX/
+.DS_Store
+Thumbs.db
+.vs/
+*.suo
+*.user
+*.slnx
